@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quinlog News Website</title>
+  <style>
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background-color: #ffffff;
+      background-image: url(bgsports1.jpg);
+      height: 100vh;
+      background-position: center;
+      background-size: cover;
+      color: #fdfcfc;
+      line-height: 1.8;
+      height: 100%;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      border-bottom: 3px solid #fdfcfc;
+      padding-bottom: 20px;
+      margin-bottom: 60px;
+      text-align: center;
+    }
+
+    .site-title {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0 0 8px 0;
+      letter-spacing: -1px;
+    }
+
+    .tagline {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #fdfcfc;
+      margin: 0;
+    }
+
+    .article-header {
+      margin-bottom: 40px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #fffdfd;
+    }
+
+    .article-category {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #fdfcfc;
+    }
+
+    .article-title {
+      font-size: 42px;
+      font-weight: bold;
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+      letter-spacing: -0.5px;
+    }
+
+    .article-subtitle {
+      font-size: 20px;
+      color: #fdfcfc;
+      margin: 0 0 25px 0;
+      line-height: 1.5;
+    }
+
+    .article-meta {
+      font-size: 14px;
+      color: #fdfcfc;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-body {
+      margin-bottom: 50px;
+    }
+
+    .article-body p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 0 0 25px 0;
+      color: #fdfcfc;
+    }
+
+    .pictures-section {
+      margin: 50px 0;
+      padding: 40px 0;
+      border-top: 2px solid #fcfafa;
+      border-bottom: 2px solid #fffefe;
+    }
+
+    .pictures-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 0 0 30px 0;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .pictures-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .picture-placeholder {
+      aspect-ratio: 4/3;
+      background-color: #f5f5f5;
+      border: 2px solid #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #666666;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: background-color 0.2s;
+    }
+
+    .picture-placeholder:hover {
+      background-color: #e8e8e8;
+    }
+
+    .picture-caption {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #fdfcfc;
+      text-align: center;
+      font-style: italic;
+    }
+
+    footer {
+      border-top: 2px solid #fcfbfb;
+      margin-top: 60px;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .copyright {
+      font-size: 14px;
+      color: #fcfbfb;
+      margin: 0;
+    }
+
+    @media (max-width: 768px) {
+      .site-title {
+        font-size: 36px;
+      }
+
+      .article-title {
+        font-size: 32px;
+      }
+
+      .article-subtitle {
+        font-size: 18px;
+      }
+
+      .article-body p {
+        font-size: 16px;
+      }
+
+    }
+  </style>
+ </head>
+
+ <body>
+  <div class="container">
+   <header>
+    <h1 class="site-title" id="site-title">KBQ Inc. Quin Articles</h1>
+    <p class="tagline" id="tagline">Student News &amp; Stories</p>
+   </header>
+   <main>
+    <article>
+     <div class="article-header">
+      <div class="article-category" id="article-category">
+       Sports
+      </div>
+      <h2 class="article-title" id="article-title">Philippines’ Asian Youth Games medalists to receive cash incentives, phones</h2>
+      <p class="article-subtitle" id="article-subtitle">Filipino medalists in the Asian Youth Games will reap financial rewards.</p>
+      <div class="article-meta">
+       By <span id="article-author">Delfin Dioquino</span> • November 3, 2025
+      </div>
+     </div>
+     <div class="article-body">
+      <p id="article-body-1">Cash bonuses and top-of-the-line phones will be given to the athletes who contributed to the Philippines’ haul of seven golds, seven silvers, and 10 bronzes in the continental showdown held in Bahrain in October. According to Philippine Sports Commission chairman Patrick “Pato” Gregorio, gold medalists will receive P500,000, while silver and bronze medalists will get P300,000 and P100,000, respectively, from the government.  </p>
+      <p id="article-body-2">Under Republic Act No. 10699, medalists in team events with less than five participants will equally split the incentives. That means muay standout Jan Brix Ramiscal will pocket a total of P550,000 — P300,000 for his silver in the boys’ wai kru 16-17 and P250,000 for his share of the gold with Tyron Jamborillo in the boys’ mixed team mai muay.      </p>
+      <p id="article-body-3">Other gold medalists include Kram Airam Carpio in pencak silat, Charlie Ratcliff in mixed martial arts, Lyre Anie Ngina and Zeth Gabriel Bueno in muay, Pi Durden Wangkay in athletics, and Isabella Butler in jiu-jitsu. Aside from government bonuses, the Philippine Olympic Committee (POC) will also reward the medalists.   </p>
+      <p id="article-body-4">POC president Abraham “Bambol” Tolentino said after the presentation of medalists on Monday, November 3, that the organization will try to give half the value of the government-mandated incentives. The POC also secured sponsorship of iPhone 17 Pro Max for the gold medalists and iPhone 17 for the silver and bronze medalists.  </p>
+      <p id="article-body-5">“Everyone is inspired,” said Tolentino in Filipino. “They should really be given incentives.” The Philippines enjoyed its finest campaign in the Asian Youth Games as it surpassed its two-gold, three-silver loot in the previous edition in 2013.  </p>
+     </div>
+    </article>
+    <section class="pictures-section">
+     <h3 class="pictures-title" id="pictures-title">Gallery</h3>
+     <div class="pictures-grid">
+      <div>
+       <div class="picture-placeholder">
+        <img src="sports1.jpg" width="230" height="160"> 
+       </div>
+       <p class="picture-caption" id="caption-1"></p>
+      </div>
+      <div>
+       <div class="picture-placeholder">
+        <img src="sports2.jpg" width="230" height="160">
+       </div>
+       <p class="picture-caption" id="caption-2"></p>
+      </div>
+      <div>
+       <div class="picture-placeholder">
+        <img src="sports3.jpg" width="230" height="160">
+       </div>
+       <p class="picture-caption" id="caption-3"></p>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer>
+    <p class="copyright" id="copyright">© 2025 KBQ Inc. Quin Articles. Credits to the legal owners of todays top trendings. Peace and Love.</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      background_color: "#ffffff",
+      text_color: "#1a1a1a",
+      accent_color: "#666666",
+      font_family: "Georgia",
+      font_size: 16,
+      site_title: "KBQ Inc. Quin Articles",
+      tagline: "Student News & Stories",
+      article_category: "Sports",
+      article_title: "Philippines’ Asian Youth Games medalists to receive cash incentives, phones",
+      article_subtitle: "Filipino medalists in the Asian Youth Games will reap financial rewards.",
+      article_author: "Delfin Dioquino",
+      article_body_1: "Cash bonuses and top-of-the-line phones will be given to the athletes who contributed to the Philippines’ haul of seven golds, seven silvers, and 10 bronzes in the continental showdown held in Bahrain in October. According to Philippine Sports Commission chairman Patrick “Pato” Gregorio, gold medalists will receive P500,000, while silver and bronze medalists will get P300,000 and P100,000, respectively, from the government.  ",
+      article_body_2: "Under Republic Act No. 10699, medalists in team events with less than five participants will equally split the incentives. That means muay standout Jan Brix Ramiscal will pocket a total of P550,000 — P300,000 for his silver in the boys’ wai kru 16-17 and P250,000 for his share of the gold with Tyron Jamborillo in the boys’ mixed team mai muay.      ",
+      article_body_3: "Other gold medalists include Kram Airam Carpio in pencak silat, Charlie Ratcliff in mixed martial arts, Lyre Anie Ngina and Zeth Gabriel Bueno in muay, Pi Durden Wangkay in athletics, and Isabella Butler in jiu-jitsu. Aside from government bonuses, the Philippine Olympic Committee (POC) will also reward the medalists.   ",
+      article_body_4: "POC president Abraham “Bambol” Tolentino said after the presentation of medalists on Monday, November 3, that the organization will try to give half the value of the government-mandated incentives. The POC also secured sponsorship of iPhone 17 Pro Max for the gold medalists and iPhone 17 for the silver and bronze medalists.  ",
+      article_body_5: "“Everyone is inspired,” said Tolentino in Filipino. “They should really be given incentives.” The Philippines enjoyed its finest campaign in the Asian Youth Games as it surpassed its two-gold, three-silver loot in the previous edition in 2013.  ",
+      copyright: "© 2025 KBQ Inc. Quin Articles. Credits to the legal owners of todays top trendings. Peace and Love.",
+      pictures_title: "Gallery",
+      caption_1: "",
+      caption_2: "",
+      caption_3: ""
+    };
+
+    </script></body>
+</html>
